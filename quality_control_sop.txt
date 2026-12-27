@@ -1,0 +1,22 @@
+LABORATORY SOP: INTERNAL QUALITY CONTROL
+
+Document ID: SOP-QC-001
+Department: Quality Control
+
+Purpose:
+To monitor analytical performance and identify
+potential quality problems.
+
+Procedure:
+
+1. Perform quality control according to the approved schedule.
+2. Record QC results.
+3. Compare QC values against established control limits.
+4. Review QC charts and trends.
+5. Investigate QC failures before proceeding.
+6. Document corrective and preventive actions.
+7. Obtain authorized approval before resuming affected testing.
+
+Important:
+Do not release patient results when QC acceptance criteria
+are not met. Follow the approved laboratory procedure.

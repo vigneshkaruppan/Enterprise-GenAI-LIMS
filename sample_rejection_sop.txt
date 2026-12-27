@@ -1,0 +1,31 @@
+LABORATORY SOP: SAMPLE REJECTION
+
+Document ID: SOP-SR-001
+Department: Sample Collection
+
+Purpose:
+To define the procedure for identifying and rejecting
+unsuitable laboratory samples.
+
+Sample rejection criteria:
+
+1. Unlabelled samples.
+2. Incorrect patient identification.
+3. Leaking sample containers.
+4. Insufficient sample quantity.
+5. Hemolysed samples when unsuitable for the requested test.
+6. Incorrect collection tube.
+
+Procedure:
+
+1. Inspect the sample upon receipt.
+2. Verify patient identification and sample details.
+3. Check sample condition and quantity.
+4. Record the rejection reason in the laboratory system.
+5. Notify the responsible department or authorized person.
+6. Request recollection when required.
+7. Maintain rejection documentation.
+
+Important:
+Sample rejection decisions must follow the approved
+laboratory SOP and authorized laboratory procedures.

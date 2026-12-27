@@ -1,0 +1,26 @@
+# Secrets
+.streamlit/secrets.toml
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+*.log
+
+# Database files
+*.mdf
+*.ldf
+
+# AI vector database
+chroma_db/
+
+# Machine learning models
+models/*.pkl
+models/*.joblib
+
+# Virtual environment
+venv/
+.venv/
